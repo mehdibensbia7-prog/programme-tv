@@ -1,18 +1,11 @@
 {
-  "updatedAt": 1795850284614,
+  "updatedAt": 1795895350041,
   "items": [
     {
       "title": "Avengers : Doomsday",
       "link": "https://www.themoviedb.org/movie/1003596",
       "image": "https://image.tmdb.org/t/p/w300/cCUxE6EJ9zi1YfdsxU8rWLgqQnN.jpg",
       "desc": "Les Avengers, les Wakandais, les Quatre Fantastiques, les New Avengers et les X-Men, tous héros issus de trois univers distincts se retrouve...",
-      "isAI": false
-    },
-    {
-      "title": "L'Odyssée",
-      "link": "https://www.themoviedb.org/movie/1368337",
-      "image": "https://image.tmdb.org/t/p/w300/jKf0p3fhO893ROvRuvuSDsZSvK6.jpg",
-      "desc": "Ulysse, roi d'Ithaque, entreprend un périple périlleux pour regagner son royaume après la guerre de Troie. Alors qu'ils traversent la Médite...",
       "isAI": false
     },
     {
@@ -23,24 +16,31 @@
       "isAI": false
     },
     {
+      "title": "L'Odyssée",
+      "link": "https://www.themoviedb.org/movie/1368337",
+      "image": "https://image.tmdb.org/t/p/w300/jKf0p3fhO893ROvRuvuSDsZSvK6.jpg",
+      "desc": "Ulysse, roi d'Ithaque, entreprend un périple périlleux pour regagner son royaume après la guerre de Troie. Alors qu'ils traversent la Médite...",
+      "isAI": false
+    },
+    {
+      "title": "Street Fighter",
+      "link": "https://www.themoviedb.org/movie/1153576",
+      "image": "https://image.tmdb.org/t/p/w300/k53HHxQ4rQG0dME6nsofii3QNS7.jpg",
+      "desc": "En 1993, Ryu et Ken Masters, deux Street Fighters autrefois inséparables, sont replongés dans l’arène lorsque la mystérieuse Chun-Li les rec...",
+      "isAI": false
+    },
+    {
+      "title": "Billie, à la croisée des mondes",
+      "link": "https://www.themoviedb.org/movie/1538497",
+      "image": "https://image.tmdb.org/t/p/w300/r2JzhxYaRlPgIndM6wGLJJftTmG.jpg",
+      "desc": "Une adolescente maladroite et sa mère supra-organisée découvrent que ce qui la rend unique pourrait bien provenir de pouvoirs magiques capab...",
+      "isAI": false
+    },
+    {
       "title": "The Mosquito Bowl",
       "link": "https://www.themoviedb.org/movie/1458300",
       "image": "https://image.tmdb.org/t/p/w300/9vqBni5nflDX9CmvftTB08Q9kca.jpg",
       "desc": "Après Pearl Harbor, quatre stars de football américain universitaire s'engagent dans les Marines, découvrant la force de la fraternité et le...",
-      "isAI": false
-    },
-    {
-      "title": "You Can See Everything",
-      "link": "https://www.themoviedb.org/movie/1765072",
-      "image": "https://image.tmdb.org/t/p/w300/hzRa2W9PIZkAwuijlsSMbte0bfq.jpg",
-      "desc": "Trente-quatre jours avant son incarcération, Elizabeth Holmes, ancienne figure de la Silicon Valley et fondatrice déchue de Theranos, condam...",
-      "isAI": false
-    },
-    {
-      "title": "The Social Reckoning",
-      "link": "https://www.themoviedb.org/movie/1281331",
-      "image": "https://image.tmdb.org/t/p/w300/tT7zUMxr0guYP3GnKsFjINjLkiE.jpg",
-      "desc": "Frances Haugen, une jeune ingénieure chez Facebook, qui sollicite l'aide de Jeff Horwitz, journaliste au Wall Street Journal. Ensemble, ils ...",
       "isAI": false
     }
   ]

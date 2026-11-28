@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1795850286406,
+  "updatedAt": 1795895351668,
   "items": [
     {
       "title": "The Gilded Age",
@@ -10,6 +10,16 @@
       "episodes": "5 saisons · 33 épisodes",
       "nextEpisodeDate": "29 novembre 2026",
       "platform": "HBO Max"
+    },
+    {
+      "title": "The Voice (États-Unis)",
+      "image": "https://image.tmdb.org/t/p/w300/7ah1WExcMkzbq7sARCTmcC23tBr.jpg",
+      "link": "https://www.themoviedb.org/tv/37678",
+      "synopsis": "Les meilleurs chanteurs du pays s’affrontent dans un grand concours de chant, dont le gagnant est couronné « The Voice ». Le programme repose sur un format inno…",
+      "status": "En cours",
+      "episodes": "30 saisons · 712 épisodes",
+      "nextEpisodeDate": "30 novembre 2026",
+      "platform": "TF1+"
     },
     {
       "title": "Shetland",
@@ -30,16 +40,6 @@
       "episodes": "28 saisons · 602 épisodes",
       "nextEpisodeDate": "3 décembre 2026",
       "platform": "Netflix"
-    },
-    {
-      "title": "The Voice (États-Unis)",
-      "image": "https://image.tmdb.org/t/p/w300/7ah1WExcMkzbq7sARCTmcC23tBr.jpg",
-      "link": "https://www.themoviedb.org/tv/37678",
-      "synopsis": "Les meilleurs chanteurs du pays s’affrontent dans un grand concours de chant, dont le gagnant est couronné « The Voice ». Le programme repose sur un format inno…",
-      "status": "En cours",
-      "episodes": "30 saisons · 712 épisodes",
-      "nextEpisodeDate": "30 novembre 2026",
-      "platform": "TF1+"
     },
     {
       "title": "Les Simpson",
