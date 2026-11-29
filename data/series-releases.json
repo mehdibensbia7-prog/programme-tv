@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1795895351668,
+  "updatedAt": 1795935091558,
   "items": [
     {
       "title": "The Gilded Age",
@@ -42,6 +42,16 @@
       "platform": "Netflix"
     },
     {
+      "title": "Phinéas et Ferb",
+      "image": "https://image.tmdb.org/t/p/w300/wgEDwsPxEeYk3hLWKsTgs1KJhS6.jpg",
+      "link": "https://www.themoviedb.org/tv/1877",
+      "synopsis": "Phineas et Ferb sont des demi-frères passant leurs vacances d'été à martyriser leur soeur, à s'imaginer des aventures extraordinaires dans leur jardin... sans s…",
+      "status": "En cours",
+      "episodes": "6 saisons · 263 épisodes",
+      "nextEpisodeDate": "1 décembre 2026",
+      "platform": "Disney Plus"
+    },
+    {
       "title": "Les Simpson",
       "image": "https://image.tmdb.org/t/p/w300/py1CAYqgpKKtLBdtctLIXfDYDjW.jpg",
       "link": "https://www.themoviedb.org/tv/456",
@@ -70,16 +80,6 @@
       "episodes": "1 saison · 831 épisodes",
       "nextEpisodeDate": "29 novembre 2026",
       "platform": "Kocowa"
-    },
-    {
-      "title": "Doraemon",
-      "image": "https://image.tmdb.org/t/p/w300/9YqdMXlPTQGLIG67vqZdsPdPC4T.jpg",
-      "link": "https://www.themoviedb.org/tv/65733",
-      "synopsis": "Les aventures du chat bleu.…",
-      "status": "En cours",
-      "episodes": "1 saison · 1551 épisodes",
-      "nextEpisodeDate": "28 novembre 2026",
-      "platform": null
     }
   ]
 }
