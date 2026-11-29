@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T20:48:30.417Z",
+  "generatedAt": "2026-11-29T08:28:33.110Z",
   "globalStatus": "🟠 SURVEILLANCE",
   "summary": {
     "ok": 11,
@@ -11,31 +11,31 @@
     {
       "check": "data/news-ai.json",
       "status": "ok",
-      "detail": "6 élément(s), mis à jour il y a 1h.",
+      "detail": "6 élément(s), mis à jour il y a 1.6h.",
       "repaired": false
     },
     {
       "check": "data/trends-ai.json",
       "status": "ok",
-      "detail": "6 élément(s), mis à jour il y a 1h.",
+      "detail": "6 élément(s), mis à jour il y a 1.6h.",
       "repaired": false
     },
     {
       "check": "data/videos.json",
       "status": "warn",
-      "detail": "Donnée périmée : dernière mise à jour il y a 376.9h (seuil : 8h).",
+      "detail": "Donnée périmée : dernière mise à jour il y a 388.6h (seuil : 8h).",
       "repaired": false
     },
     {
       "check": "data/films-releases.json",
       "status": "ok",
-      "detail": "8 élément(s), mis à jour il y a 1h.",
+      "detail": "8 élément(s), mis à jour il y a 1.6h.",
       "repaired": false
     },
     {
       "check": "data/series-releases.json",
       "status": "ok",
-      "detail": "8 élément(s), mis à jour il y a 1h.",
+      "detail": "8 élément(s), mis à jour il y a 1.6h.",
       "repaired": false
     },
     {
