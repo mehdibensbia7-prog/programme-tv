@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796089043406,
+  "updatedAt": 1796176326985,
   "items": [
     {
       "title": "Avengers : Doomsday",
@@ -47,6 +47,15 @@
       "category": "cinema"
     },
     {
+      "title": "Violent Night 2",
+      "image": "https://image.tmdb.org/t/p/w300/tJ8iq0Vu6jEi7iDwgdHgXg6jyWO.jpg",
+      "link": "https://www.themoviedb.org/movie/1078446",
+      "synopsis": "Coupé du pôle Nord et coincé dans le centre commercial délabré de Silver Bell dans le New Jersey, un Père Noël toujours aussi blasé et bagarreur (David Harbour)…",
+      "releaseDate": "2 décembre 2026",
+      "platform": "Sortie cinéma",
+      "category": "cinema"
+    },
+    {
       "title": "Le Chat Chapeauté",
       "image": "https://image.tmdb.org/t/p/w300/jBcFgdERUGw0au9fYZc5X9M8Dfs.jpg",
       "link": "https://www.themoviedb.org/movie/1117898",
@@ -63,15 +72,6 @@
       "releaseDate": "25 janvier 2017",
       "platform": "Molotov TV",
       "category": "streaming"
-    },
-    {
-      "title": "Violent Night 2",
-      "image": "https://image.tmdb.org/t/p/w300/ePEcLaU1Rqt3CTCOVhOBDyk9x4i.jpg",
-      "link": "https://www.themoviedb.org/movie/1078446",
-      "synopsis": "Coupé du pôle Nord et coincé dans le centre commercial délabré de Silver Bell dans le New Jersey, un Père Noël toujours aussi blasé et bagarreur (David Harbour)…",
-      "releaseDate": "2 décembre 2026",
-      "platform": "Sortie cinéma",
-      "category": "cinema"
     }
   ]
 }
