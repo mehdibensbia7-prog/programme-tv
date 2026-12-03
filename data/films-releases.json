@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796176326985,
+  "updatedAt": 1796280476531,
   "items": [
     {
       "title": "Avengers : Doomsday",
@@ -11,11 +11,20 @@
       "category": "cinema"
     },
     {
+      "title": "You Can See Everything",
+      "image": "https://image.tmdb.org/t/p/w300/hzRa2W9PIZkAwuijlsSMbte0bfq.jpg",
+      "link": "https://www.themoviedb.org/movie/1765072",
+      "synopsis": "Trente-quatre jours avant son incarcération, Elizabeth Holmes, ancienne figure de la Silicon Valley et fondatrice déchue de Theranos, condamnée à plus de onze a…",
+      "releaseDate": "1 décembre 2026",
+      "platform": "Sortie cinéma",
+      "category": "cinema"
+    },
+    {
       "title": "Dune : Troisième partie",
       "image": "https://image.tmdb.org/t/p/w300/jry5ldPQuhomSzjP0XsZChq93ma.jpg",
       "link": "https://www.themoviedb.org/movie/1170608",
       "synopsis": "L'empereur Paul Atraides fait face aux retombées de son ascensions au pouvoir alors que des complots politiques et une guerre sainte à l'échelle de la galaxie m…",
-      "releaseDate": "15 décembre 2026",
+      "releaseDate": "16 décembre 2026",
       "platform": "Sortie cinéma",
       "category": "cinema"
     },
@@ -43,15 +52,6 @@
       "link": "https://www.themoviedb.org/movie/1286656",
       "synopsis": "Un acteur en difficulté avec un visage partiellement paralysé et un trouble de l’élocution écrit un scénario qu’un grand studio de cinéma veut acheter. Mais l’a…",
       "releaseDate": "23 décembre 2026",
-      "platform": "Sortie cinéma",
-      "category": "cinema"
-    },
-    {
-      "title": "Violent Night 2",
-      "image": "https://image.tmdb.org/t/p/w300/tJ8iq0Vu6jEi7iDwgdHgXg6jyWO.jpg",
-      "link": "https://www.themoviedb.org/movie/1078446",
-      "synopsis": "Coupé du pôle Nord et coincé dans le centre commercial délabré de Silver Bell dans le New Jersey, un Père Noël toujours aussi blasé et bagarreur (David Harbour)…",
-      "releaseDate": "2 décembre 2026",
       "platform": "Sortie cinéma",
       "category": "cinema"
     },
