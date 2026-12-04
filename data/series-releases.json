@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796370041445,
+  "updatedAt": 1796416570651,
   "items": [
     {
       "title": "The Gilded Age",
@@ -52,16 +52,6 @@
       "platform": "Kocowa"
     },
     {
-      "title": "Le Tonight Show",
-      "image": "https://image.tmdb.org/t/p/w300/1g9k0mSogSkkC7aRZlrTvGYMudE.jpg",
-      "link": "https://www.themoviedb.org/tv/59941",
-      "synopsis": "Mêlant humour et talk-show, Jimmy Fallon reçoit des personnalités de la musique, du cinéma, ou encore du sport, pour un entretien.…",
-      "status": "En cours",
-      "episodes": "14 saisons · 2452 épisodes",
-      "nextEpisodeDate": null,
-      "platform": null
-    },
-    {
       "title": "Doraemon",
       "image": "https://image.tmdb.org/t/p/w300/9YqdMXlPTQGLIG67vqZdsPdPC4T.jpg",
       "link": "https://www.themoviedb.org/tv/65733",
@@ -72,14 +62,24 @@
       "platform": null
     },
     {
-      "title": "New York Unité Spéciale",
-      "image": "https://image.tmdb.org/t/p/w300/q2DwtUCzfMc6yKcvxwzJJBp3U1O.jpg",
-      "link": "https://www.themoviedb.org/tv/2734",
-      "synopsis": "Les inspecteurs qui font partie de la division des Crimes sexuels (SVU) du service de police de la ville de New York (NYPD) enquêtent sur des crimes de nature s…",
+      "title": "Le Daily Show",
+      "image": "https://image.tmdb.org/t/p/w300/np5l5SGS990ZV6FcP9CCRPq3hSe.jpg",
+      "link": "https://www.themoviedb.org/tv/2224",
+      "synopsis": "Trevor Noah et l'équipe de la plus fausse information au monde abordent les plus grandes histoires de l'actualité, de la politique et de la culture pop.…",
       "status": "En cours",
-      "episodes": "28 saisons · 602 épisodes",
-      "nextEpisodeDate": "7 janvier 2027",
-      "platform": "Netflix"
+      "episodes": "32 saisons · 4300 épisodes",
+      "nextEpisodeDate": "7 décembre 2026",
+      "platform": null
+    },
+    {
+      "title": "Late Night with Seth Meyers",
+      "image": "https://image.tmdb.org/t/p/w300/hZYQjSo7mHZ06w52mzfN8izFTwZ.jpg",
+      "link": "https://www.themoviedb.org/tv/61818",
+      "synopsis": "Aucun résumé disponible.",
+      "status": "En cours",
+      "episodes": "14 saisons · 1860 épisodes",
+      "nextEpisodeDate": "8 décembre 2026",
+      "platform": null
     }
   ]
 }
