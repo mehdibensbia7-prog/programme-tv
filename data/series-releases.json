@@ -1,16 +1,6 @@
 {
-  "updatedAt": 1796454417356,
+  "updatedAt": 1796501550477,
   "items": [
-    {
-      "title": "The Gilded Age",
-      "image": "https://image.tmdb.org/t/p/w300/l36aFd248esuJJ1uIe0Za96bLTR.jpg",
-      "link": "https://www.themoviedb.org/tv/81723",
-      "synopsis": "Aux États-Unis, le Gilded Age désigne la période de prospérité qui suivit la guerre de Sécession. En 1882, la jeune Marian Brook quitte la Pennsylvanie après la…",
-      "status": "En cours",
-      "episodes": "5 saisons · 33 épisodes",
-      "nextEpisodeDate": "6 décembre 2026",
-      "platform": "HBO Max"
-    },
     {
       "title": "Les Simpson",
       "image": "https://image.tmdb.org/t/p/w300/py1CAYqgpKKtLBdtctLIXfDYDjW.jpg",
@@ -32,14 +22,14 @@
       "platform": "Hayu Amazon Channel"
     },
     {
-      "title": "The Voice (États-Unis)",
-      "image": "https://image.tmdb.org/t/p/w300/7ah1WExcMkzbq7sARCTmcC23tBr.jpg",
-      "link": "https://www.themoviedb.org/tv/37678",
-      "synopsis": "Les meilleurs chanteurs du pays s’affrontent dans un grand concours de chant, dont le gagnant est couronné « The Voice ». Le programme repose sur un format inno…",
+      "title": "The Gilded Age",
+      "image": "https://image.tmdb.org/t/p/w300/l36aFd248esuJJ1uIe0Za96bLTR.jpg",
+      "link": "https://www.themoviedb.org/tv/81723",
+      "synopsis": "Aux États-Unis, le Gilded Age désigne la période de prospérité qui suivit la guerre de Sécession. En 1882, la jeune Marian Brook quitte la Pennsylvanie après la…",
       "status": "En cours",
-      "episodes": "30 saisons · 712 épisodes",
-      "nextEpisodeDate": "7 décembre 2026",
-      "platform": "TF1+"
+      "episodes": "5 saisons · 33 épisodes",
+      "nextEpisodeDate": "6 décembre 2026",
+      "platform": "HBO Max"
     },
     {
       "title": "Running Man",
@@ -57,7 +47,7 @@
       "link": "https://www.themoviedb.org/tv/65733",
       "synopsis": "Les aventures du chat bleu.…",
       "status": "En cours",
-      "episodes": "1 saison · 1551 épisodes",
+      "episodes": "1 saison · 1552 épisodes",
       "nextEpisodeDate": "5 décembre 2026",
       "platform": null
     },
@@ -70,6 +60,16 @@
       "episodes": "32 saisons · 4300 épisodes",
       "nextEpisodeDate": "7 décembre 2026",
       "platform": null
+    },
+    {
+      "title": "Demain nous appartient",
+      "image": "https://image.tmdb.org/t/p/w300/7BjipkA48xXLauTg45QKiOb144a.jpg",
+      "link": "https://www.themoviedb.org/tv/72879",
+      "synopsis": "La baie de Sète. Une violente explosion. Au milieu du chaos, une mère cherche son fils. Était-il sur l’un des bateaux qui se sont percutés ? Aurait-il participé…",
+      "status": "En cours",
+      "episodes": "3 saisons · 2330 épisodes",
+      "nextEpisodeDate": "7 décembre 2026",
+      "platform": "TF1+"
     },
     {
       "title": "Late Night with Seth Meyers",
