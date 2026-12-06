@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796501550477,
+  "updatedAt": 1796540155957,
   "items": [
     {
       "title": "Les Simpson",
@@ -48,7 +48,7 @@
       "synopsis": "Les aventures du chat bleu.…",
       "status": "En cours",
       "episodes": "1 saison · 1552 épisodes",
-      "nextEpisodeDate": "5 décembre 2026",
+      "nextEpisodeDate": null,
       "platform": null
     },
     {
