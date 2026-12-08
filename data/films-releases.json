@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796694169384,
+  "updatedAt": 1796752702912,
   "items": [
     {
       "title": "Avengers : Doomsday",
@@ -12,7 +12,7 @@
     },
     {
       "title": "Dune : Troisième partie",
-      "image": "https://image.tmdb.org/t/p/w300/kyuNh1Lw22GTZ9YG8q5ZeKzXKse.jpg",
+      "image": "https://image.tmdb.org/t/p/w300/kAGuZsiwtwerp1ilWBBLqpWuQ6W.jpg",
       "link": "https://www.themoviedb.org/movie/1170608",
       "synopsis": "L'empereur Paul Atraides fait face aux retombées de son ascensions au pouvoir alors que des complots politiques et une guerre sainte à l'échelle de la galaxie m…",
       "releaseDate": "16 décembre 2026",
@@ -65,13 +65,13 @@
       "category": "cinema"
     },
     {
-      "title": "Jumanji : Bienvenue dans notre Monde",
-      "image": "https://image.tmdb.org/t/p/w300/xGWD6Fk3oREh7Wqhkc48oaKHSrn.jpg",
-      "link": "https://www.themoviedb.org/movie/1260649",
-      "synopsis": "À Noël, Dwayne Johnson, Kevin Hart, Jack Black et Karen Gillan reprennent du service dans JUMANJI : BIENVENUE DANS NOTRE MONDE, le chapitre final de la trilogie…",
-      "releaseDate": "23 décembre 2026",
-      "platform": "Sortie cinéma",
-      "category": "cinema"
+      "title": "La La Land",
+      "image": "https://image.tmdb.org/t/p/w300/5KIj6aioW1UtUT1IV0qqW5iZbNH.jpg",
+      "link": "https://www.themoviedb.org/movie/313369",
+      "synopsis": "Au cœur de Los Angeles, une actrice en devenir prénommée Mia sert des cafés entre deux auditions. De son côté, Sebastian, passionné de jazz, joue du piano dans …",
+      "releaseDate": "25 janvier 2017",
+      "platform": "Molotov TV",
+      "category": "streaming"
     }
   ]
 }
