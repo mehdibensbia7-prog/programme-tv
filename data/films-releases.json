@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796787344261,
+  "updatedAt": 1796847915456,
   "items": [
     {
       "title": "Avengers : Doomsday",
@@ -29,15 +29,6 @@
       "category": "cinema"
     },
     {
-      "title": "Wildwood : La prophétie de la forêt",
-      "image": "https://image.tmdb.org/t/p/w300/t1ULVKdV69fQPu8BLPLyfrHuu28.jpg",
-      "link": "https://www.themoviedb.org/movie/791523",
-      "synopsis": "Prue, une jeune fille courageuse, part à la recherche de son petit frère, enlevé et retenu dans la forêt interdite peuplée de créatures enchantées, d’alliés ina…",
-      "releaseDate": "9 décembre 2026",
-      "platform": "Sortie cinéma",
-      "category": "cinema"
-    },
-    {
       "title": "La bola negra",
       "image": "https://image.tmdb.org/t/p/w300/ttsFxxHKwCHrtAGJt58rpNqHdFw.jpg",
       "link": "https://www.themoviedb.org/movie/1422041",
@@ -56,22 +47,31 @@
       "category": "cinema"
     },
     {
-      "title": "Le Chat Chapeauté",
-      "image": "https://image.tmdb.org/t/p/w300/jBcFgdERUGw0au9fYZc5X9M8Dfs.jpg",
-      "link": "https://www.themoviedb.org/movie/1117898",
-      "synopsis": "Le Chat se voit confier sa mission la plus difficile jusqu'à présent... aider deux frères et sœurs qui ont du mal à s'installer dans une nouvelle ville.…",
-      "releaseDate": "9 décembre 2026",
+      "title": "Jumanji : Bienvenue dans notre Monde",
+      "image": "https://image.tmdb.org/t/p/w300/xGWD6Fk3oREh7Wqhkc48oaKHSrn.jpg",
+      "link": "https://www.themoviedb.org/movie/1260649",
+      "synopsis": "À Noël, Dwayne Johnson, Kevin Hart, Jack Black et Karen Gillan reprennent du service dans JUMANJI : BIENVENUE DANS NOTRE MONDE, le chapitre final de la trilogie…",
+      "releaseDate": "23 décembre 2026",
       "platform": "Sortie cinéma",
       "category": "cinema"
     },
     {
-      "title": "La La Land",
-      "image": "https://image.tmdb.org/t/p/w300/5KIj6aioW1UtUT1IV0qqW5iZbNH.jpg",
-      "link": "https://www.themoviedb.org/movie/313369",
-      "synopsis": "Au cœur de Los Angeles, une actrice en devenir prénommée Mia sert des cafés entre deux auditions. De son côté, Sebastian, passionné de jazz, joue du piano dans …",
-      "releaseDate": "25 janvier 2017",
-      "platform": "Molotov TV",
-      "category": "streaming"
+      "title": "Angry Birds : La grande envolée",
+      "image": "https://image.tmdb.org/t/p/w300/fzbkRRQYPfDn5iWHGo4rKFpyDXg.jpg",
+      "link": "https://www.themoviedb.org/movie/1300926",
+      "synopsis": "En cette période de fêtes de fin d’année, un Angry Bird va devoir relever son plus grand défi : survivre à la paternité… tout en sauvant le monde !.…",
+      "releaseDate": "23 décembre 2026",
+      "platform": "Sortie cinéma",
+      "category": "cinema"
+    },
+    {
+      "title": "Werwulf",
+      "image": "https://image.tmdb.org/t/p/w300/aksIcsrJ3GpmdZOSCc7agbtcFqX.jpg",
+      "link": "https://www.themoviedb.org/movie/1421903",
+      "synopsis": "Un récit poignant de dévouement, de damnation et du diable qui sommeille en soi.…",
+      "releaseDate": "6 janvier 2027",
+      "platform": "Sortie cinéma",
+      "category": "cinema"
     }
   ]
 }
