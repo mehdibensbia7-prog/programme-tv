@@ -1,17 +1,17 @@
 # Rapport de santé — Programme TV
 
 **Statut global : 🟠 SURVEILLANCE**
-Généré le 10 décembre 2026 à 03:58
+Généré le 10 décembre 2026 à 23:53
 
-11 OK · 1 avertissement(s) · 0 échec(s) · 0 auto-réparation(s)
+7 OK · 5 avertissement(s) · 0 échec(s) · 0 auto-réparation(s)
 
 ## Détail
 
-- ✅ **data/news-ai.json** — 6 élément(s), mis à jour il y a 7.6h.
-- ✅ **data/trends-ai.json** — 6 élément(s), mis à jour il y a 7.6h.
-- ⚠️ **data/videos.json** — Donnée périmée : dernière mise à jour il y a 648.1h (seuil : 8h).
-- ✅ **data/films-releases.json** — 8 élément(s), mis à jour il y a 7.6h.
-- ✅ **data/series-releases.json** — 8 élément(s), mis à jour il y a 7.6h.
+- ⚠️ **data/news-ai.json** — Donnée périmée : dernière mise à jour il y a 9.9h (seuil : 8h).
+- ⚠️ **data/trends-ai.json** — Donnée périmée : dernière mise à jour il y a 9.9h (seuil : 8h).
+- ⚠️ **data/videos.json** — Donnée périmée : dernière mise à jour il y a 668h (seuil : 8h).
+- ⚠️ **data/films-releases.json** — Donnée périmée : dernière mise à jour il y a 9.9h (seuil : 8h).
+- ⚠️ **data/series-releases.json** — Donnée périmée : dernière mise à jour il y a 9.9h (seuil : 8h).
 - ✅ **Radio · France Info** — Flux joignable (HTTP 200).
 - ✅ **Radio · France Culture** — Flux joignable (HTTP 200).
 - ✅ **Radio · France Musique** — Flux joignable (HTTP 200).
