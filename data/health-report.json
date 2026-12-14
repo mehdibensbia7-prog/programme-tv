@@ -1,41 +1,41 @@
 {
-  "generatedAt": "2026-12-13T22:42:34.063Z",
+  "generatedAt": "2026-12-14T15:24:41.681Z",
   "globalStatus": "🟠 SURVEILLANCE",
   "summary": {
-    "ok": 7,
-    "warn": 5,
+    "ok": 11,
+    "warn": 1,
     "fail": 0,
     "repaired": 0
   },
   "checks": [
     {
       "check": "data/news-ai.json",
-      "status": "warn",
-      "detail": "Donnée périmée : dernière mise à jour il y a 9.8h (seuil : 8h).",
+      "status": "ok",
+      "detail": "6 élément(s), mis à jour il y a 7.8h.",
       "repaired": false
     },
     {
       "check": "data/trends-ai.json",
-      "status": "warn",
-      "detail": "Donnée périmée : dernière mise à jour il y a 9.8h (seuil : 8h).",
+      "status": "ok",
+      "detail": "6 élément(s), mis à jour il y a 7.8h.",
       "repaired": false
     },
     {
       "check": "data/videos.json",
       "status": "warn",
-      "detail": "Donnée périmée : dernière mise à jour il y a 738.8h (seuil : 8h).",
+      "detail": "Donnée périmée : dernière mise à jour il y a 755.5h (seuil : 8h).",
       "repaired": false
     },
     {
       "check": "data/films-releases.json",
-      "status": "warn",
-      "detail": "Donnée périmée : dernière mise à jour il y a 9.8h (seuil : 8h).",
+      "status": "ok",
+      "detail": "8 élément(s), mis à jour il y a 7.8h.",
       "repaired": false
     },
     {
       "check": "data/series-releases.json",
-      "status": "warn",
-      "detail": "Donnée périmée : dernière mise à jour il y a 9.8h (seuil : 8h).",
+      "status": "ok",
+      "detail": "8 élément(s), mis à jour il y a 7.8h.",
       "repaired": false
     },
     {
