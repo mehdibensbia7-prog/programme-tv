@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797233699970,
+  "updatedAt": 1797328466313,
   "items": [
     {
       "title": "Avengers : Doomsday",
@@ -38,20 +38,20 @@
       "category": "cinema"
     },
     {
-      "title": "Tabloïd",
-      "image": "https://image.tmdb.org/t/p/w300/nJbTPpeu8Y2xlHtwE2gsDeExsr.jpg",
-      "link": "https://www.themoviedb.org/movie/1532610",
-      "synopsis": "Avec une équipe de journalistes aussi talentueux qu'indésirables, ils vont déclencher une révolution de l'information à coups de scandales, de sexe et de faits …",
-      "releaseDate": "6 janvier 2027",
-      "platform": "Sortie cinéma",
-      "category": "cinema"
-    },
-    {
       "title": "Jumanji : Bienvenue dans notre Monde",
       "image": "https://image.tmdb.org/t/p/w300/xGWD6Fk3oREh7Wqhkc48oaKHSrn.jpg",
       "link": "https://www.themoviedb.org/movie/1260649",
       "synopsis": "À Noël, Dwayne Johnson, Kevin Hart, Jack Black et Karen Gillan reprennent du service dans JUMANJI : BIENVENUE DANS NOTRE MONDE, le chapitre final de la trilogie…",
       "releaseDate": "23 décembre 2026",
+      "platform": "Sortie cinéma",
+      "category": "cinema"
+    },
+    {
+      "title": "Tabloïd",
+      "image": "https://image.tmdb.org/t/p/w300/nJbTPpeu8Y2xlHtwE2gsDeExsr.jpg",
+      "link": "https://www.themoviedb.org/movie/1532610",
+      "synopsis": "Avec une équipe de journalistes aussi talentueux qu'indésirables, ils vont déclencher une révolution de l'information à coups de scandales, de sexe et de faits …",
+      "releaseDate": "6 janvier 2027",
       "platform": "Sortie cinéma",
       "category": "cinema"
     },
