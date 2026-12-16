@@ -1,24 +1,6 @@
 {
-  "updatedAt": 1797328466313,
+  "updatedAt": 1797400064822,
   "items": [
-    {
-      "title": "Avengers : Doomsday",
-      "image": "https://image.tmdb.org/t/p/w300/xKkL4f32x48xDD9Js7OAeHaAp4S.jpg",
-      "link": "https://www.themoviedb.org/movie/1003596",
-      "synopsis": "Les Avengers, les Wakandais, les Quatre Fantastiques, les New Avengers et les X-Men, tous héros issus de trois univers distincts se retrouvent sur une trajectoi…",
-      "releaseDate": "16 décembre 2026",
-      "platform": "Sortie cinéma",
-      "category": "cinema"
-    },
-    {
-      "title": "Dune : Troisième partie",
-      "image": "https://image.tmdb.org/t/p/w300/kAGuZsiwtwerp1ilWBBLqpWuQ6W.jpg",
-      "link": "https://www.themoviedb.org/movie/1170608",
-      "synopsis": "L'empereur Paul Atraides fait face aux retombées de son ascensions au pouvoir alors que des complots politiques et une guerre sainte à l'échelle de la galaxie m…",
-      "releaseDate": "16 décembre 2026",
-      "platform": "Sortie cinéma",
-      "category": "cinema"
-    },
     {
       "title": "You Can See Everything",
       "image": "https://image.tmdb.org/t/p/w300/hzRa2W9PIZkAwuijlsSMbte0bfq.jpg",
@@ -29,11 +11,11 @@
       "category": "cinema"
     },
     {
-      "title": "La bola negra",
-      "image": "https://image.tmdb.org/t/p/w300/ttsFxxHKwCHrtAGJt58rpNqHdFw.jpg",
-      "link": "https://www.themoviedb.org/movie/1422041",
-      "synopsis": "Espagne 1932, 1937, 2017. Trois hommes. Trois époques. Un même fil invisible de désir, de douleur et d'héritage. LA BOLA NEGRA traverse le temps pour révéler ce…",
-      "releaseDate": "16 décembre 2026",
+      "title": "Année Zéro",
+      "image": "https://image.tmdb.org/t/p/w300/tZcXKzlSzpZxqPu2iEg8h9Lrmr5.jpg",
+      "link": "https://www.themoviedb.org/movie/1408207",
+      "synopsis": "Un empire qui vacille. Un souverain rongé par la peur. Une étoile qui se lève au-dessus de Bethléem. À la naissance du Christ, la terreur d’Hérode conduit au ma…",
+      "releaseDate": "13 janvier 2027",
       "platform": "Sortie cinéma",
       "category": "cinema"
     },
@@ -42,6 +24,15 @@
       "image": "https://image.tmdb.org/t/p/w300/xGWD6Fk3oREh7Wqhkc48oaKHSrn.jpg",
       "link": "https://www.themoviedb.org/movie/1260649",
       "synopsis": "À Noël, Dwayne Johnson, Kevin Hart, Jack Black et Karen Gillan reprennent du service dans JUMANJI : BIENVENUE DANS NOTRE MONDE, le chapitre final de la trilogie…",
+      "releaseDate": "23 décembre 2026",
+      "platform": "Sortie cinéma",
+      "category": "cinema"
+    },
+    {
+      "title": "I Play Rocky",
+      "image": "https://image.tmdb.org/t/p/w300/kFR4ItqqxZM39agxutDU8GJjBLe.jpg",
+      "link": "https://www.themoviedb.org/movie/1286656",
+      "synopsis": "L'incroyable histoire vraie d'un acteur inconnu, animé par une conviction inébranlable : il n'était pas seulement destiné à écrire Rocky, il était destiné à êtr…",
       "releaseDate": "23 décembre 2026",
       "platform": "Sortie cinéma",
       "category": "cinema"
@@ -56,11 +47,11 @@
       "category": "cinema"
     },
     {
-      "title": "I Play Rocky",
-      "image": "https://image.tmdb.org/t/p/w300/kFR4ItqqxZM39agxutDU8GJjBLe.jpg",
-      "link": "https://www.themoviedb.org/movie/1286656",
-      "synopsis": "L'incroyable histoire vraie d'un acteur inconnu, animé par une conviction inébranlable : il n'était pas seulement destiné à écrire Rocky, il était destiné à êtr…",
-      "releaseDate": "23 décembre 2026",
+      "title": "Werwulf : la bête maudite",
+      "image": "https://image.tmdb.org/t/p/w300/aksIcsrJ3GpmdZOSCc7agbtcFqX.jpg",
+      "link": "https://www.themoviedb.org/movie/1421903",
+      "synopsis": "L’histoire terrifiante d’un homme tourmenté qui lutte contre une malédiction se manifestant à chaque pleine lune. Tout commence dans la campagne anglaise, en 13…",
+      "releaseDate": "6 janvier 2027",
       "platform": "Sortie cinéma",
       "category": "cinema"
     },
@@ -70,6 +61,15 @@
       "link": "https://www.themoviedb.org/movie/1300926",
       "synopsis": "En cette période de fêtes de fin d’année, un Angry Bird va devoir relever son plus grand défi : survivre à la paternité… tout en sauvant le monde !.…",
       "releaseDate": "23 décembre 2026",
+      "platform": "Sortie cinéma",
+      "category": "cinema"
+    },
+    {
+      "title": "Mona",
+      "image": "https://image.tmdb.org/t/p/w300/6igPcpRqTffhFPodhJbWWWYRFP5.jpg",
+      "link": "https://www.themoviedb.org/movie/1391239",
+      "synopsis": "Lorsque Mona Friedman décroche un petit rôle dans un théâtre de quartier, cette femme au foyer discrète et effacée découvre un espace où, pour la première fois,…",
+      "releaseDate": "13 janvier 2027",
       "platform": "Sortie cinéma",
       "category": "cinema"
     }
