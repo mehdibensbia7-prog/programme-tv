@@ -1,11 +1,11 @@
 {
-  "updatedAt": 1797440230604,
+  "updatedAt": 1797465275827,
   "items": [
     {
       "title": "Eşref Tek",
-      "image": "https://image.tmdb.org/t/p/w300/e1hj14Ry0CnYeZfcheKbpt2LXXz.jpg",
+      "image": "https://image.tmdb.org/t/p/w300/AomM8ifudUG9Y0Y1HOnUgIz6Bzp.jpg",
       "link": "https://www.themoviedb.org/tv/337372",
-      "synopsis": "Aucun résumé disponible.",
+      "synopsis": "Après un drame sanglant à Chypre, Eşref Tek et son ami Kadir gagnent Istanbul. Eşref y ouvre un casino clandestin aux mises les plus élevées de la ville pour ac…",
       "status": "En cours",
       "episodes": "1 saison · 8 épisodes",
       "nextEpisodeDate": "22 décembre 2026",
@@ -62,16 +62,6 @@
       "platform": "Disney Plus"
     },
     {
-      "title": "Goede Tijden, Slechte Tijden",
-      "image": "https://image.tmdb.org/t/p/w300/p1oXgtJ0q0wAcEp3tHA5DpiynxL.jpg",
-      "link": "https://www.themoviedb.org/tv/11890",
-      "synopsis": "Aucun résumé disponible.",
-      "status": "En cours",
-      "episodes": "37 saisons · 7475 épisodes",
-      "nextEpisodeDate": "16 décembre 2026",
-      "platform": null
-    },
-    {
       "title": "Kamen Rider",
       "image": "https://image.tmdb.org/t/p/w300/fIJNVBa6MJStPiOvhLV69nAdu0e.jpg",
       "link": "https://www.themoviedb.org/tv/2661",
@@ -80,6 +70,16 @@
       "episodes": "37 saisons · 1762 épisodes",
       "nextEpisodeDate": "20 décembre 2026",
       "platform": "Crunchyroll Amazon Channel"
+    },
+    {
+      "title": "Goede Tijden, Slechte Tijden",
+      "image": "https://image.tmdb.org/t/p/w300/p1oXgtJ0q0wAcEp3tHA5DpiynxL.jpg",
+      "link": "https://www.themoviedb.org/tv/11890",
+      "synopsis": "Aucun résumé disponible.",
+      "status": "En cours",
+      "episodes": "37 saisons · 7475 épisodes",
+      "nextEpisodeDate": "16 décembre 2026",
+      "platform": null
     }
   ]
 }
