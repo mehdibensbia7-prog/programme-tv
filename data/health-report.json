@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T06:58:54.359Z",
+  "generatedAt": "2026-12-17T14:11:08.733Z",
   "globalStatus": "🟠 SURVEILLANCE",
   "summary": {
     "ok": 11,
@@ -23,7 +23,7 @@
     {
       "check": "data/videos.json",
       "status": "warn",
-      "detail": "Donnée périmée : dernière mise à jour il y a 819.1h (seuil : 8h).",
+      "detail": "Donnée périmée : dernière mise à jour il y a 826.3h (seuil : 8h).",
       "repaired": false
     },
     {
