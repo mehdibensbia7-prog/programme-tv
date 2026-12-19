@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797680744407,
+  "updatedAt": 1797699008276,
   "items": [
     {
       "title": "I Play Rocky",
@@ -65,11 +65,11 @@
       "category": "cinema"
     },
     {
-      "title": "Tabloïd",
-      "image": "https://image.tmdb.org/t/p/w300/nJbTPpeu8Y2xlHtwE2gsDeExsr.jpg",
-      "link": "https://www.themoviedb.org/movie/1532610",
-      "synopsis": "Avec une équipe de journalistes aussi talentueux qu'indésirables, ils vont déclencher une révolution de l'information à coups de scandales, de sexe et de faits …",
-      "releaseDate": "6 janvier 2027",
+      "title": "Mona",
+      "image": "https://image.tmdb.org/t/p/w300/6igPcpRqTffhFPodhJbWWWYRFP5.jpg",
+      "link": "https://www.themoviedb.org/movie/1391239",
+      "synopsis": "Lorsque Mona Friedman décroche un petit rôle dans un théâtre de quartier, cette femme au foyer discrète et effacée découvre un espace où, pour la première fois,…",
+      "releaseDate": "13 janvier 2027",
       "platform": "Sortie cinéma",
       "category": "cinema"
     }
