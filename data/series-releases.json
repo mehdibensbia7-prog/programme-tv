@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797741128485,
+  "updatedAt": 1797767603056,
   "items": [
     {
       "title": "Eşref Tek",
@@ -30,16 +30,6 @@
       "episodes": "24 saisons · 3251 épisodes",
       "nextEpisodeDate": "20 décembre 2026",
       "platform": "Hayu Amazon Channel"
-    },
-    {
-      "title": "Doraemon",
-      "image": "https://image.tmdb.org/t/p/w300/9YqdMXlPTQGLIG67vqZdsPdPC4T.jpg",
-      "link": "https://www.themoviedb.org/tv/65733",
-      "synopsis": "Les aventures du chat bleu.…",
-      "status": "En cours",
-      "episodes": "1 saison · 1553 épisodes",
-      "nextEpisodeDate": "19 décembre 2026",
-      "platform": null
     },
     {
       "title": "Binnelanders",
@@ -78,6 +68,16 @@
       "synopsis": "Aucun résumé disponible.",
       "status": "En cours",
       "episodes": "37 saisons · 7475 épisodes",
+      "nextEpisodeDate": "21 décembre 2026",
+      "platform": null
+    },
+    {
+      "title": "Coronation Street",
+      "image": "https://image.tmdb.org/t/p/w300/5x1HXqYqPyYw7oc7Isu1lvVmwRP.jpg",
+      "link": "https://www.themoviedb.org/tv/291",
+      "synopsis": "Aucun résumé disponible.",
+      "status": "En cours",
+      "episodes": "68 saisons · 4978 épisodes",
       "nextEpisodeDate": "21 décembre 2026",
       "platform": null
     }
