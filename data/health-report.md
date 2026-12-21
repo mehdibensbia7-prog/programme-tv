@@ -1,7 +1,7 @@
 # Rapport de santé — Programme TV
 
 **Statut global : 🟠 SURVEILLANCE**
-Généré le 21 décembre 2026 à 07:00
+Généré le 21 décembre 2026 à 16:47
 
 11 OK · 1 avertissement(s) · 0 échec(s) · 0 auto-réparation(s)
 
@@ -9,7 +9,7 @@ Généré le 21 décembre 2026 à 07:00
 
 - ✅ **data/news-ai.json** — 6 élément(s), mis à jour il y a 2h.
 - ✅ **data/trends-ai.json** — 6 élément(s), mis à jour il y a 2h.
-- ⚠️ **data/videos.json** — Donnée périmée : dernière mise à jour il y a 915.1h (seuil : 8h).
+- ⚠️ **data/videos.json** — Donnée périmée : dernière mise à jour il y a 924.9h (seuil : 8h).
 - ✅ **data/films-releases.json** — 8 élément(s), mis à jour il y a 2h.
 - ✅ **data/series-releases.json** — 8 élément(s), mis à jour il y a 2h.
 - ✅ **Radio · France Info** — Flux joignable (HTTP 200).
