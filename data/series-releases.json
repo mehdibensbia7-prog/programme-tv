@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797947187341,
+  "updatedAt": 1797979998183,
   "items": [
     {
       "title": "Eşref Tek",
@@ -42,16 +42,6 @@
       "platform": null
     },
     {
-      "title": "Kamen Rider",
-      "image": "https://image.tmdb.org/t/p/w300/fIJNVBa6MJStPiOvhLV69nAdu0e.jpg",
-      "link": "https://www.themoviedb.org/tv/2661",
-      "synopsis": "Le monde est tourmenté par Shocker, une mystérieuse organisation terroriste, qui recrute ses agents en kidnappant des personnes qu'ils transforment en mutants c…",
-      "status": "En cours",
-      "episodes": "37 saisons · 1762 épisodes",
-      "nextEpisodeDate": "27 décembre 2026",
-      "platform": "Crunchyroll Amazon Channel"
-    },
-    {
       "title": "Binnelanders",
       "image": "https://image.tmdb.org/t/p/w300/3bzECfllho8PphdYujLUIuhncJD.jpg",
       "link": "https://www.themoviedb.org/tv/206559",
@@ -60,6 +50,16 @@
       "episodes": "22 saisons · 5243 épisodes",
       "nextEpisodeDate": "22 décembre 2026",
       "platform": null
+    },
+    {
+      "title": "Kamen Rider",
+      "image": "https://image.tmdb.org/t/p/w300/fIJNVBa6MJStPiOvhLV69nAdu0e.jpg",
+      "link": "https://www.themoviedb.org/tv/2661",
+      "synopsis": "Le monde est tourmenté par Shocker, une mystérieuse organisation terroriste, qui recrute ses agents en kidnappant des personnes qu'ils transforment en mutants c…",
+      "status": "En cours",
+      "episodes": "37 saisons · 1762 épisodes",
+      "nextEpisodeDate": "27 décembre 2026",
+      "platform": "Crunchyroll Amazon Channel"
     },
     {
       "title": "Les Simpson",
