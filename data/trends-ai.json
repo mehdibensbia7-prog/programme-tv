@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1798032505468,
+  "updatedAt": 1798065895727,
   "items": [
     {
       "title": "Avengers : Doomsday",
@@ -13,6 +13,13 @@
       "link": "https://www.themoviedb.org/movie/1170608",
       "image": "https://image.tmdb.org/t/p/w300/kAGuZsiwtwerp1ilWBBLqpWuQ6W.jpg",
       "desc": "L'empereur Paul Atreides fait face aux retombées de son ascensions au pouvoir alors que des complots politiques et une guerre sainte à l'éch...",
+      "isAI": false
+    },
+    {
+      "title": "Les Nouvelles Mésaventures de Cliff Booth",
+      "link": "https://www.themoviedb.org/movie/1457866",
+      "image": "https://image.tmdb.org/t/p/w300/bnDQDRV4kRzg3NOkzOUg6qVKS6N.jpg",
+      "desc": "En tant que « fixer », Booth serait l'homme que les studios appelleraient quand quelque chose doit disparaître discrètement. Scandales, chan...",
       "isAI": false
     },
     {
@@ -34,13 +41,6 @@
       "link": "https://www.themoviedb.org/movie/1368337",
       "image": "https://image.tmdb.org/t/p/w300/e0WY2Y5ED4KvAY1QXdroyMDHVwu.jpg",
       "desc": "Ulysse, roi d'Ithaque, entreprend un périple périlleux pour regagner son royaume après la guerre de Troie. Alors qu'ils traversent la Médite...",
-      "isAI": false
-    },
-    {
-      "title": "Le Chat Chapeauté",
-      "link": "https://www.themoviedb.org/movie/1117898",
-      "image": "https://image.tmdb.org/t/p/w300/kTy1Asauh2q11X3WlZUY46UHAfg.jpg",
-      "desc": "Une toute nouvelle aventure où malice, magie et chaos règnent en maîtres. Fidèle à lui-même, le chat sème la joie chez les enfants avec son ...",
       "isAI": false
     }
   ]
