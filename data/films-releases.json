@@ -1,15 +1,6 @@
 {
-  "updatedAt": 1797979997861,
+  "updatedAt": 1798004267376,
   "items": [
-    {
-      "title": "I Play Rocky",
-      "image": "https://image.tmdb.org/t/p/w300/qY5KwIwC3MsfFXLEVVnR8GJFMro.jpg",
-      "link": "https://www.themoviedb.org/movie/1286656",
-      "synopsis": "L'incroyable histoire vraie d'un acteur inconnu, animé par une conviction inébranlable : il n'était pas seulement destiné à écrire Rocky, il était destiné à êtr…",
-      "releaseDate": "23 décembre 2026",
-      "platform": "Sortie cinéma",
-      "category": "cinema"
-    },
     {
       "title": "You Can See Everything",
       "image": "https://image.tmdb.org/t/p/w300/hzRa2W9PIZkAwuijlsSMbte0bfq.jpg",
@@ -29,29 +20,11 @@
       "category": "cinema"
     },
     {
-      "title": "Jumanji : Bienvenue dans notre Monde",
-      "image": "https://image.tmdb.org/t/p/w300/xGWD6Fk3oREh7Wqhkc48oaKHSrn.jpg",
-      "link": "https://www.themoviedb.org/movie/1260649",
-      "synopsis": "À Noël, Dwayne Johnson, Kevin Hart, Jack Black et Karen Gillan reprennent du service dans JUMANJI : BIENVENUE DANS NOTRE MONDE, le chapitre final de la trilogie…",
-      "releaseDate": "23 décembre 2026",
-      "platform": "Sortie cinéma",
-      "category": "cinema"
-    },
-    {
       "title": "Année Zéro",
       "image": "https://image.tmdb.org/t/p/w300/tZcXKzlSzpZxqPu2iEg8h9Lrmr5.jpg",
       "link": "https://www.themoviedb.org/movie/1408207",
       "synopsis": "Un empire qui vacille. Un souverain rongé par la peur. Une étoile qui se lève au-dessus de Bethléem. À la naissance du Christ, la terreur d’Hérode conduit au ma…",
       "releaseDate": "13 janvier 2027",
-      "platform": "Sortie cinéma",
-      "category": "cinema"
-    },
-    {
-      "title": "Angry Birds : La grande envolée",
-      "image": "https://image.tmdb.org/t/p/w300/fzbkRRQYPfDn5iWHGo4rKFpyDXg.jpg",
-      "link": "https://www.themoviedb.org/movie/1300926",
-      "synopsis": "En cette période de fêtes de fin d’année, un Angry Bird va devoir relever son plus grand défi : survivre à la paternité… tout en sauvant le monde !.…",
-      "releaseDate": "23 décembre 2026",
       "platform": "Sortie cinéma",
       "category": "cinema"
     },
@@ -65,11 +38,38 @@
       "category": "cinema"
     },
     {
-      "title": "King",
-      "image": "https://image.tmdb.org/t/p/w300/mCeqj456ZX9ylpdgOfUAdffF8xM.jpg",
-      "link": "https://www.themoviedb.org/movie/1145110",
-      "synopsis": "Un tueur à gages redoutable évolue dans le milieu de la pègre tout en étant confronté à des conflits émotionnels déchirants et à une histoire d'amour.…",
-      "releaseDate": "24 décembre 2026",
+      "title": "Mona",
+      "image": "https://image.tmdb.org/t/p/w300/6igPcpRqTffhFPodhJbWWWYRFP5.jpg",
+      "link": "https://www.themoviedb.org/movie/1391239",
+      "synopsis": "Lorsque Mona Friedman décroche un petit rôle dans un théâtre de quartier, cette femme au foyer discrète et effacée découvre un espace où, pour la première fois,…",
+      "releaseDate": "13 janvier 2027",
+      "platform": "Sortie cinéma",
+      "category": "cinema"
+    },
+    {
+      "title": "Kung Fu Soccer",
+      "image": "https://image.tmdb.org/t/p/w300/jc1SybJxwSqZMATFghslCk011Wp.jpg",
+      "link": "https://www.themoviedb.org/movie/1491920",
+      "synopsis": "Aucun synopsis disponible.",
+      "releaseDate": "13 janvier 2027",
+      "platform": "Sortie cinéma",
+      "category": "cinema"
+    },
+    {
+      "title": "Tabloïd",
+      "image": "https://image.tmdb.org/t/p/w300/nJbTPpeu8Y2xlHtwE2gsDeExsr.jpg",
+      "link": "https://www.themoviedb.org/movie/1532610",
+      "synopsis": "Avec une équipe de journalistes aussi talentueux qu'indésirables, ils vont déclencher une révolution de l'information à coups de scandales, de sexe et de faits …",
+      "releaseDate": "6 janvier 2027",
+      "platform": "Sortie cinéma",
+      "category": "cinema"
+    },
+    {
+      "title": "Mouse",
+      "image": "https://image.tmdb.org/t/p/w300/eGAlr3BftYVkPdDnwctHx17r89R.jpg",
+      "link": "https://www.themoviedb.org/movie/1241052",
+      "synopsis": "Inséparables depuis l'enfance, Callie et Minnie profitent de l'été avant d'entamer leur dernière année de lycée. Mais un drame inattendu vient bouleverser leur …",
+      "releaseDate": "6 janvier 2027",
       "platform": "Sortie cinéma",
       "category": "cinema"
     }

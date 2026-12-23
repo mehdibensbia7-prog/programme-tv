@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797979996677,
+  "updatedAt": 1798004266880,
   "items": [
     {
       "title": "Avengers : Doomsday",
@@ -19,7 +19,7 @@
       "title": "Ray Gunn",
       "link": "https://www.themoviedb.org/movie/940009",
       "image": "https://image.tmdb.org/t/p/w300/6nk2JzxSHj8AsecBcL9wfQHObsX.jpg",
-      "desc": "À Metropia, une ville tentaculaire dans un futur alternatif vu depuis l'année 1939, le détective privé Raymond Gunn est entraîné dans une af...",
+      "desc": "Dans la ville rétrofuturiste de Metropia, le détective privé Raymond Gunn est pris dans une affaire impliquant des aliens, des meurtriers et...",
       "isAI": false
     },
     {
@@ -37,10 +37,10 @@
       "isAI": false
     },
     {
-      "title": "Club Kid",
-      "link": "https://www.themoviedb.org/movie/1585239",
-      "image": "https://image.tmdb.org/t/p/w300/lfznSwfaXWLxW5TR09IoNV9OwhM.jpg",
-      "desc": "Peter (Jordan Firstman), organisateur de soirées branchées à New York, mène une existence aussi effrénée qu’insouciante, rythmée par les nui...",
+      "title": "L'Odyssée",
+      "link": "https://www.themoviedb.org/movie/1368337",
+      "image": "https://image.tmdb.org/t/p/w300/e0WY2Y5ED4KvAY1QXdroyMDHVwu.jpg",
+      "desc": "Ulysse, roi d'Ithaque, entreprend un périple périlleux pour regagner son royaume après la guerre de Troie. Alors qu'ils traversent la Médite...",
       "isAI": false
     }
   ]
