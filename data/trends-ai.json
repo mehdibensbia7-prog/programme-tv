@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1798508383710,
+  "updatedAt": 1798555750021,
   "items": [
     {
       "title": "Avengers : Doomsday",
@@ -12,14 +12,7 @@
       "title": "Dune : Troisième partie",
       "link": "https://www.themoviedb.org/movie/1170608",
       "image": "https://image.tmdb.org/t/p/w300/kAGuZsiwtwerp1ilWBBLqpWuQ6W.jpg",
-      "desc": "L'empereur Paul Atreides fait face aux retombées de son ascensions au pouvoir alors que des complots politiques et une guerre sainte à l'éch...",
-      "isAI": false
-    },
-    {
-      "title": "Les Nouvelles Mésaventures de Cliff Booth",
-      "link": "https://www.themoviedb.org/movie/1457866",
-      "image": "https://image.tmdb.org/t/p/w300/bnDQDRV4kRzg3NOkzOUg6qVKS6N.jpg",
-      "desc": "En tant que « fixer », Booth serait l'homme que les studios appelleraient quand quelque chose doit disparaître discrètement. Scandales, chan...",
+      "desc": "L'empereur Paul Atréides doit affronter les conséquences de son règne alors que d'anciens alliés refont surface, que de nouvelles menaces te...",
       "isAI": false
     },
     {
@@ -30,10 +23,10 @@
       "isAI": false
     },
     {
-      "title": "Ghost Soldier",
-      "link": "https://www.themoviedb.org/movie/1562642",
-      "image": "https://image.tmdb.org/t/p/w300/cKN3Dhlp6GY2VppTUJ5mUX6vSsS.jpg",
-      "desc": "Fitzgerald, un homme solitaire au passé mystérieux qui mène une vie tranquille dans sa ville natale. Lorsqu'une puissante multinationale étr...",
+      "title": "Les Nouvelles Mésaventures de Cliff Booth",
+      "link": "https://www.themoviedb.org/movie/1457866",
+      "image": "https://image.tmdb.org/t/p/w300/bnDQDRV4kRzg3NOkzOUg6qVKS6N.jpg",
+      "desc": "En tant que « fixer », Booth serait l'homme que les studios appelleraient quand quelque chose doit disparaître discrètement. Scandales, chan...",
       "isAI": false
     },
     {
@@ -41,6 +34,13 @@
       "link": "https://www.themoviedb.org/movie/1567605",
       "image": "https://image.tmdb.org/t/p/w300/1P0pCmXLJPb0CeLWEJYqiWVNJDZ.jpg",
       "desc": "Hanté par trois esprits la veille de Noël, Scrooge doit faire face à son passé, son présent et son avenir pour avoir une dernière chance de ...",
+      "isAI": false
+    },
+    {
+      "title": "Digger",
+      "link": "https://www.themoviedb.org/movie/1248832",
+      "image": "https://image.tmdb.org/t/p/w300/gPCCGMQCrrMNM3mR3vqIdbdJxJ5.jpg",
+      "desc": "L’homme le plus puissant du monde se lance dans une mission frénétique pour prouver qu’il est le sauveur de l’humanité avant que le désastre...",
       "isAI": false
     }
   ]
