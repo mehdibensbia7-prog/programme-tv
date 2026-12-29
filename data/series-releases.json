@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1798555751768,
+  "updatedAt": 1798586377577,
   "items": [
     {
       "title": "Eşref Tek",
@@ -32,6 +32,16 @@
       "platform": "Kocowa"
     },
     {
+      "title": "Kamen Rider",
+      "image": "https://image.tmdb.org/t/p/w300/fIJNVBa6MJStPiOvhLV69nAdu0e.jpg",
+      "link": "https://www.themoviedb.org/tv/2661",
+      "synopsis": "Le monde est tourmenté par Shocker, une mystérieuse organisation terroriste, qui recrute ses agents en kidnappant des personnes qu'ils transforment en mutants c…",
+      "status": "En cours",
+      "episodes": "37 saisons · 1762 épisodes",
+      "nextEpisodeDate": "3 janvier 2027",
+      "platform": "Crunchyroll Amazon Channel"
+    },
+    {
       "title": "Goede Tijden, Slechte Tijden",
       "image": "https://image.tmdb.org/t/p/w300/p1oXgtJ0q0wAcEp3tHA5DpiynxL.jpg",
       "link": "https://www.themoviedb.org/tv/11890",
@@ -42,14 +52,14 @@
       "platform": null
     },
     {
-      "title": "Kamen Rider",
-      "image": "https://image.tmdb.org/t/p/w300/fIJNVBa6MJStPiOvhLV69nAdu0e.jpg",
-      "link": "https://www.themoviedb.org/tv/2661",
-      "synopsis": "Le monde est tourmenté par Shocker, une mystérieuse organisation terroriste, qui recrute ses agents en kidnappant des personnes qu'ils transforment en mutants c…",
+      "title": "라디오스타",
+      "image": "https://image.tmdb.org/t/p/w300/ofo50w2DTFcPkOm3iguWGU3Y8cw.jpg",
+      "link": "https://www.themoviedb.org/tv/65270",
+      "synopsis": "Aucun résumé disponible.",
       "status": "En cours",
-      "episodes": "37 saisons · 1762 épisodes",
-      "nextEpisodeDate": "3 janvier 2027",
-      "platform": "Crunchyroll Amazon Channel"
+      "episodes": "2 saisons · 996 épisodes",
+      "nextEpisodeDate": "30 décembre 2026",
+      "platform": "Kocowa"
     },
     {
       "title": "Watch What Happens Live with Andy Cohen",
@@ -62,24 +72,14 @@
       "platform": "Hayu Amazon Channel"
     },
     {
-      "title": "Demain nous appartient",
-      "image": "https://image.tmdb.org/t/p/w300/zd4wQCN8rOC8zNd12IU2PLiRACx.jpg",
-      "link": "https://www.themoviedb.org/tv/72879",
-      "synopsis": "La baie de Sète. Une violente explosion. Au milieu du chaos, une mère cherche son fils. Était-il sur l’un des bateaux qui se sont percutés ? Aurait-il participé…",
+      "title": "나 혼자 산다",
+      "image": "https://image.tmdb.org/t/p/w300/bq3Emv3pJLUyHvwGqiAXRwJvAmL.jpg",
+      "link": "https://www.themoviedb.org/tv/65282",
+      "synopsis": "« I Live Alone » (나 혼자 산다) est une émission de télé-réalité sud-coréenne de forme documentaire diffusée sur MBC. Elle suit au quotidien les membres d'un club ba…",
       "status": "En cours",
-      "episodes": "3 saisons · 2355 épisodes",
-      "nextEpisodeDate": "29 décembre 2026",
-      "platform": "TF1+"
-    },
-    {
-      "title": "Le Daily Show",
-      "image": "https://image.tmdb.org/t/p/w300/np5l5SGS990ZV6FcP9CCRPq3hSe.jpg",
-      "link": "https://www.themoviedb.org/tv/2224",
-      "synopsis": "Trevor Noah et l'équipe de la plus fausse information au monde abordent les plus grandes histoires de l'actualité, de la politique et de la culture pop.…",
-      "status": "En cours",
-      "episodes": "32 saisons · 4315 épisodes",
-      "nextEpisodeDate": "4 janvier 2027",
-      "platform": null
+      "episodes": "1 saison · 679 épisodes",
+      "nextEpisodeDate": "1 janvier 2027",
+      "platform": "Kocowa"
     }
   ]
 }
