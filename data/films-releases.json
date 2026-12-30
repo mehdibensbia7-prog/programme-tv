@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1798586377300,
+  "updatedAt": 1798609731692,
   "items": [
     {
       "title": "Werwulf : la bête maudite",
@@ -7,15 +7,6 @@
       "link": "https://www.themoviedb.org/movie/1421903",
       "synopsis": "L’histoire terrifiante d’un homme tourmenté qui lutte contre une malédiction se manifestant à chaque pleine lune. Tout commence dans la campagne anglaise, en 13…",
       "releaseDate": "6 janvier 2027",
-      "platform": "Sortie cinéma",
-      "category": "cinema"
-    },
-    {
-      "title": "You Can See Everything",
-      "image": "https://image.tmdb.org/t/p/w300/hzRa2W9PIZkAwuijlsSMbte0bfq.jpg",
-      "link": "https://www.themoviedb.org/movie/1765072",
-      "synopsis": "Trente-quatre jours avant son incarcération, Elizabeth Holmes, ancienne figure de la Silicon Valley et fondatrice déchue de Theranos, condamnée à plus de onze a…",
-      "releaseDate": "1 décembre 2026",
       "platform": "Sortie cinéma",
       "category": "cinema"
     },
@@ -29,11 +20,11 @@
       "category": "cinema"
     },
     {
-      "title": "The Last Pickpocket in New York",
-      "image": "https://image.tmdb.org/t/p/w300/ijH8eonTPxsdbVEz4ctnt1ZFdRm.jpg",
-      "link": "https://www.themoviedb.org/movie/1458099",
-      "synopsis": "Harry Lehman, pickpocket de carrière, survit depuis des décennies en subtilisant portefeuilles et objets de valeur dans les rues de New York. Mais lorsqu'il vol…",
-      "releaseDate": "11 décembre 2026",
+      "title": "Artificial",
+      "image": "https://image.tmdb.org/t/p/w300/tD4JOGcI5SSBKSFo4coObYwRlxE.jpg",
+      "link": "https://www.themoviedb.org/movie/1492198",
+      "synopsis": "En novembre 2023, en pleine explosion mondiale de l'intelligence artificielle, le cofondateur d'OpenAI, Ilya Sutskever, s'est associé au conseil d'administratio…",
+      "releaseDate": "27 janvier 2027",
       "platform": "Sortie cinéma",
       "category": "cinema"
     },
@@ -70,6 +61,15 @@
       "link": "https://www.themoviedb.org/movie/1241052",
       "synopsis": "Inséparables depuis l'enfance, Callie et Minnie profitent de l'été avant d'entamer leur dernière année de lycée. Mais un drame inattendu vient bouleverser leur …",
       "releaseDate": "6 janvier 2027",
+      "platform": "Sortie cinéma",
+      "category": "cinema"
+    },
+    {
+      "title": "Le Royaume d'Orïsha",
+      "image": "https://image.tmdb.org/t/p/w300/2Sh2uCJNwlaMxYqBO0Yu8Yd5DeE.jpg",
+      "link": "https://www.themoviedb.org/movie/621304",
+      "synopsis": "Une jeune femme, Orisha, assiste à la mort de sa mère et de magiciens connus sous le nom de maji. La jeune femme va devoir faire équipe avec un voleur et éviter…",
+      "releaseDate": "27 janvier 2027",
       "platform": "Sortie cinéma",
       "category": "cinema"
     }

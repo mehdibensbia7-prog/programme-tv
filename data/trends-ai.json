@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1798586376881,
+  "updatedAt": 1798609731079,
   "items": [
     {
       "title": "Avengers : Doomsday",
@@ -11,7 +11,7 @@
     {
       "title": "Dune : Troisième partie",
       "link": "https://www.themoviedb.org/movie/1170608",
-      "image": "https://image.tmdb.org/t/p/w300/kAGuZsiwtwerp1ilWBBLqpWuQ6W.jpg",
+      "image": "https://image.tmdb.org/t/p/w300/fhVg3nhNWxG31dyGEl01HTBhzQN.jpg",
       "desc": "L'empereur Paul Atréides doit affronter les conséquences de son règne alors que d'anciens alliés refont surface, que de nouvelles menaces te...",
       "isAI": false
     },
@@ -25,8 +25,15 @@
     {
       "title": "Digger",
       "link": "https://www.themoviedb.org/movie/1248832",
-      "image": "https://image.tmdb.org/t/p/w300/56XB9VbqeevaJJ8osB5TEniSxjc.jpg",
+      "image": "https://image.tmdb.org/t/p/w300/zjF6xIjcJbxQUwjOreTYW6pwRuF.jpg",
       "desc": "L’homme le plus puissant du monde se lance dans une mission frénétique pour prouver qu’il est le sauveur de l’humanité avant que le désastre...",
+      "isAI": false
+    },
+    {
+      "title": "Spider-Man : Brand New Day",
+      "link": "https://www.themoviedb.org/movie/969681",
+      "image": "https://image.tmdb.org/t/p/w300/6OEtkkzoyusZDm2uMJojlWZSLR9.jpg",
+      "desc": "Quatre ans se sont écoulés, Peter, désormais adulte, vit seul, s'est volontairement effacé de la vie et des souvenirs de ses proches. Luttan...",
       "isAI": false
     },
     {
@@ -34,13 +41,6 @@
       "link": "https://www.themoviedb.org/movie/1567605",
       "image": "https://image.tmdb.org/t/p/w300/1P0pCmXLJPb0CeLWEJYqiWVNJDZ.jpg",
       "desc": "Hanté par trois esprits la veille de Noël, Scrooge doit faire face à son passé, son présent et son avenir pour avoir une dernière chance de ...",
-      "isAI": false
-    },
-    {
-      "title": "Les Nouvelles Mésaventures de Cliff Booth",
-      "link": "https://www.themoviedb.org/movie/1457866",
-      "image": "https://image.tmdb.org/t/p/w300/bnDQDRV4kRzg3NOkzOUg6qVKS6N.jpg",
-      "desc": "En tant que « fixer », Booth serait l'homme que les studios appelleraient quand quelque chose doit disparaître discrètement. Scandales, chan...",
       "isAI": false
     }
   ]
