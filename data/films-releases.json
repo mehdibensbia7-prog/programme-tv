@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1798639031328,
+  "updatedAt": 1798673237412,
   "items": [
     {
       "title": "Werwulf : la bête maudite",
@@ -29,11 +29,11 @@
       "category": "cinema"
     },
     {
-      "title": "Année Zéro",
-      "image": "https://image.tmdb.org/t/p/w300/tZcXKzlSzpZxqPu2iEg8h9Lrmr5.jpg",
-      "link": "https://www.themoviedb.org/movie/1408207",
-      "synopsis": "Un empire qui vacille. Un souverain rongé par la peur. Une étoile qui se lève au-dessus de Bethléem. À la naissance du Christ, la terreur d’Hérode conduit au ma…",
-      "releaseDate": "13 janvier 2027",
+      "title": "Tabloïd",
+      "image": "https://image.tmdb.org/t/p/w300/nJbTPpeu8Y2xlHtwE2gsDeExsr.jpg",
+      "link": "https://www.themoviedb.org/movie/1532610",
+      "synopsis": "Avec une équipe de journalistes aussi talentueux qu'indésirables, ils vont déclencher une révolution de l'information à coups de scandales, de sexe et de faits …",
+      "releaseDate": "6 janvier 2027",
       "platform": "Sortie cinéma",
       "category": "cinema"
     },
@@ -47,11 +47,11 @@
       "category": "cinema"
     },
     {
-      "title": "Tabloïd",
-      "image": "https://image.tmdb.org/t/p/w300/nJbTPpeu8Y2xlHtwE2gsDeExsr.jpg",
-      "link": "https://www.themoviedb.org/movie/1532610",
-      "synopsis": "Avec une équipe de journalistes aussi talentueux qu'indésirables, ils vont déclencher une révolution de l'information à coups de scandales, de sexe et de faits …",
-      "releaseDate": "6 janvier 2027",
+      "title": "Année Zéro",
+      "image": "https://image.tmdb.org/t/p/w300/tZcXKzlSzpZxqPu2iEg8h9Lrmr5.jpg",
+      "link": "https://www.themoviedb.org/movie/1408207",
+      "synopsis": "Un empire qui vacille. Un souverain rongé par la peur. Une étoile qui se lève au-dessus de Bethléem. À la naissance du Christ, la terreur d’Hérode conduit au ma…",
+      "releaseDate": "13 janvier 2027",
       "platform": "Sortie cinéma",
       "category": "cinema"
     },
