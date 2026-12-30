@@ -1,6 +1,18 @@
 {
-  "updatedAt": 1798609730919,
+  "updatedAt": 1798639029598,
   "items": [
+    {
+      "title": "Mauvaise nouvelle : TF1 bouleverse sa programmation ce mercredi 30 décembre",
+      "link": "https://www.allocine.fr/article/fichearticle_gen_carticle=1000239091.html",
+      "desc": "Alors que cela fait plusieurs semaines que les téléfilms de Noël rythment le quotidien des téléspectateurs de TF1, la chaîne va bouleverser ",
+      "isAI": false
+    },
+    {
+      "title": "Disponible aujourd'hui sur Netflix : ce film catastrophe inspiré d’une histoire vraie a été l'un des plus gros succès de l'année à sa sortie",
+      "link": "https://www.allocine.fr/article/fichearticle_gen_carticle=1000237145.html",
+      "desc": "Le film sort ce mercredi 30 décembre 2026 sur Netflix et il est à ne pas louper. Il est inspiré d'un drame qui s'est produit en Norvège.",
+      "isAI": false
+    },
     {
       "title": "Demain nous appartient : ce qui vous attend dans l'épisode 2368 du mercredi 30 décembre 2026 [SPOILERS]",
       "link": "https://www.allocine.fr/article/fichearticle_gen_carticle=1000238898.html",
@@ -23,18 +35,6 @@
       "title": "Ce soir sur Netflix : peut-on échapper à un amour écrit depuis des siècles ? Ce K-drama romantique joue à merveille avec le destin",
       "link": "https://www.allocine.fr/article/fichearticle_gen_carticle=1000224754.html",
       "desc": "Cette romance lie une fonctionnaire à un avocat frappé par une malédiction vieille de plusieurs siècles grâce à un mystérieux livre de sorts",
-      "isAI": false
-    },
-    {
-      "title": "46,8 millions de spectateurs en 3 jours : plus fort que House of the Dragon, Harry Potter réalise le meilleur lancement de l’histoire de HBO Max",
-      "link": "https://www.allocine.fr/article/fichearticle_gen_carticle=1000239287.html",
-      "desc": "Les chiffres viennent de tomber et c’est désormais officiel : la série “Harry Potter” est un succès, mais aussi – et surtout – un véritable ",
-      "isAI": false
-    },
-    {
-      "title": "Un Si Grand Soleil en avance : résumé de l’épisode du mercredi 30 décembre 2026 [SPOILERS]",
-      "link": "https://www.allocine.fr/article/fichearticle_gen_carticle=1000239207.html",
-      "desc": "Dans le prochain épisode de \"Un Si Grand Soleil\"... Ludo et Paloma passent à la vitesse supérieure tandis que Hugo avoue tout à Sabine.",
       "isAI": false
     }
   ]
