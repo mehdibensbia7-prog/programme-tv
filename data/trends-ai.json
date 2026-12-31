@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1798726306120,
+  "updatedAt": 1798759222522,
   "items": [
     {
       "title": "Avengers : Doomsday",
@@ -11,7 +11,7 @@
     {
       "title": "Dune : Troisième partie",
       "link": "https://www.themoviedb.org/movie/1170608",
-      "image": "https://image.tmdb.org/t/p/w300/fhVg3nhNWxG31dyGEl01HTBhzQN.jpg",
+      "image": "https://image.tmdb.org/t/p/w300/kAGuZsiwtwerp1ilWBBLqpWuQ6W.jpg",
       "desc": "L'empereur Paul Atréides doit affronter les conséquences de son règne alors que d'anciens alliés refont surface, que de nouvelles menaces te...",
       "isAI": false
     },
@@ -37,10 +37,10 @@
       "isAI": false
     },
     {
-      "title": "Scrooge",
-      "link": "https://www.themoviedb.org/movie/1567605",
-      "image": "https://image.tmdb.org/t/p/w300/1P0pCmXLJPb0CeLWEJYqiWVNJDZ.jpg",
-      "desc": "Hanté par trois esprits la veille de Noël, Scrooge doit faire face à son passé, son présent et son avenir pour avoir une dernière chance de ...",
+      "title": "Spider-Man : Brand New Day",
+      "link": "https://www.themoviedb.org/movie/969681",
+      "image": "https://image.tmdb.org/t/p/w300/6OEtkkzoyusZDm2uMJojlWZSLR9.jpg",
+      "desc": "Quatre ans se sont écoulés, Peter, désormais adulte, vit seul, s'est volontairement effacé de la vie et des souvenirs de ses proches. Luttan...",
       "isAI": false
     }
   ]

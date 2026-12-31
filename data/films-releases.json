@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1798726306648,
+  "updatedAt": 1798759223376,
   "items": [
     {
       "title": "Werwulf : la bête maudite",
@@ -20,20 +20,20 @@
       "category": "cinema"
     },
     {
-      "title": "Artificial",
-      "image": "https://image.tmdb.org/t/p/w300/tD4JOGcI5SSBKSFo4coObYwRlxE.jpg",
-      "link": "https://www.themoviedb.org/movie/1492198",
-      "synopsis": "En novembre 2023, en pleine explosion mondiale de l'intelligence artificielle, le cofondateur d'OpenAI, Ilya Sutskever, s'est associé au conseil d'administratio…",
-      "releaseDate": "27 janvier 2027",
-      "platform": "Sortie cinéma",
-      "category": "cinema"
-    },
-    {
       "title": "Tabloïd",
       "image": "https://image.tmdb.org/t/p/w300/nJbTPpeu8Y2xlHtwE2gsDeExsr.jpg",
       "link": "https://www.themoviedb.org/movie/1532610",
       "synopsis": "Avec une équipe de journalistes aussi talentueux qu'indésirables, ils vont déclencher une révolution de l'information à coups de scandales, de sexe et de faits …",
       "releaseDate": "6 janvier 2027",
+      "platform": "Sortie cinéma",
+      "category": "cinema"
+    },
+    {
+      "title": "Artificial",
+      "image": "https://image.tmdb.org/t/p/w300/tD4JOGcI5SSBKSFo4coObYwRlxE.jpg",
+      "link": "https://www.themoviedb.org/movie/1492198",
+      "synopsis": "En novembre 2023, en pleine explosion mondiale de l'intelligence artificielle, le cofondateur d'OpenAI, Ilya Sutskever, s'est associé au conseil d'administratio…",
+      "releaseDate": "27 janvier 2027",
       "platform": "Sortie cinéma",
       "category": "cinema"
     },
@@ -56,20 +56,20 @@
       "category": "cinema"
     },
     {
-      "title": "Mouse",
-      "image": "https://image.tmdb.org/t/p/w300/eGAlr3BftYVkPdDnwctHx17r89R.jpg",
-      "link": "https://www.themoviedb.org/movie/1241052",
-      "synopsis": "Inséparables depuis l'enfance, Callie et Minnie profitent de l'été avant d'entamer leur dernière année de lycée. Mais un drame inattendu vient bouleverser leur …",
-      "releaseDate": "6 janvier 2027",
-      "platform": "Sortie cinéma",
-      "category": "cinema"
-    },
-    {
       "title": "Le Royaume d'Orïsha",
       "image": "https://image.tmdb.org/t/p/w300/2Sh2uCJNwlaMxYqBO0Yu8Yd5DeE.jpg",
       "link": "https://www.themoviedb.org/movie/621304",
       "synopsis": "Une jeune femme, Orisha, assiste à la mort de sa mère et de magiciens connus sous le nom de maji. La jeune femme va devoir faire équipe avec un voleur et éviter…",
       "releaseDate": "27 janvier 2027",
+      "platform": "Sortie cinéma",
+      "category": "cinema"
+    },
+    {
+      "title": "Mouse",
+      "image": "https://image.tmdb.org/t/p/w300/eGAlr3BftYVkPdDnwctHx17r89R.jpg",
+      "link": "https://www.themoviedb.org/movie/1241052",
+      "synopsis": "Inséparables depuis l'enfance, Callie et Minnie profitent de l'été avant d'entamer leur dernière année de lycée. Mais un drame inattendu vient bouleverser leur …",
+      "releaseDate": "6 janvier 2027",
       "platform": "Sortie cinéma",
       "category": "cinema"
     }
