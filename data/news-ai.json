@@ -1,6 +1,12 @@
 {
-  "updatedAt": 1798696241279,
+  "updatedAt": 1798726305989,
   "items": [
+    {
+      "title": "Disponible aujourd'hui sur Netflix : Chad Michael Murray est de retour dans la saison 3 de cette série romantique !",
+      "link": "https://www.allocine.fr/article/fichearticle_gen_carticle=1000238449.html",
+      "desc": "Pour le dernier jour de l’année, Netflix se met aux couleurs de l’amour ! À cette occasion, la saison 3 de Retour à Sullivan's Crossing, la ",
+      "isAI": false
+    },
     {
       "title": "Demain nous appartient : ce qui vous attend dans l'épisode 2369 du jeudi 31 décembre 2026 [SPOILERS]",
       "link": "https://www.allocine.fr/article/fichearticle_gen_carticle=1000238899.html",
@@ -29,12 +35,6 @@
       "title": "Un Si Grand Soleil en avance : résumé de l’épisode du jeudi 31 décembre 2026 [SPOILERS]",
       "link": "https://www.allocine.fr/article/fichearticle_gen_carticle=1000239272.html",
       "desc": "Dans le prochain épisode de \"Un Si Grand Soleil\"... C'est le moment de fêter le Nouvel An à Montpellier ! Pablo n'arrive plus à cacher sa ja",
-      "isAI": false
-    },
-    {
-      "title": "\"Un vantard pompeux, maître de l'insignifiance\" : cette star d'Harry Potter détestait Michael Caine de toutes ses forces",
-      "link": "https://www.allocine.fr/article/fichearticle_gen_carticle=1000236531.html",
-      "desc": "Disparu le 1er décembre 2026 à 93 ans, Michael Caine a marqué l’histoire du cinéma. Mais l’icône britannique n’avait pas que des amis : en 1",
       "isAI": false
     }
   ]

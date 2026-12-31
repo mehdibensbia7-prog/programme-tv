@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1798696243093,
+  "updatedAt": 1798726307073,
   "items": [
     {
       "title": "Eşref Tek",
@@ -12,16 +12,6 @@
       "platform": "Amazon Prime Video"
     },
     {
-      "title": "Doraemon",
-      "image": "https://image.tmdb.org/t/p/w300/9YqdMXlPTQGLIG67vqZdsPdPC4T.jpg",
-      "link": "https://www.themoviedb.org/tv/65733",
-      "synopsis": "Les aventures du chat bleu.…",
-      "status": "En cours",
-      "episodes": "1 saison · 1555 épisodes",
-      "nextEpisodeDate": "31 décembre 2026",
-      "platform": null
-    },
-    {
       "title": "Harry Potter",
       "image": "https://image.tmdb.org/t/p/w300/Aahio8n39glkstegtRvMA3qqk2a.jpg",
       "link": "https://www.themoviedb.org/tv/224377",
@@ -32,14 +22,14 @@
       "platform": "HBO Max"
     },
     {
-      "title": "Running Man",
-      "image": "https://image.tmdb.org/t/p/w300/15SMnscZqd7HZ0bzruatOcKUlOV.jpg",
-      "link": "https://www.themoviedb.org/tv/33238",
-      "synopsis": "Les présentateurs de l'émission sont au nombre de 7, ils affrontent seul ou ensemble les invités afin de gagner la « course finale » et de gagner des « Running …",
+      "title": "Doraemon",
+      "image": "https://image.tmdb.org/t/p/w300/9YqdMXlPTQGLIG67vqZdsPdPC4T.jpg",
+      "link": "https://www.themoviedb.org/tv/65733",
+      "synopsis": "Les aventures du chat bleu.…",
       "status": "En cours",
-      "episodes": "1 saison · 837 épisodes",
-      "nextEpisodeDate": "3 janvier 2027",
-      "platform": "Kocowa"
+      "episodes": "1 saison · 1555 épisodes",
+      "nextEpisodeDate": "31 décembre 2026",
+      "platform": null
     },
     {
       "title": "Kamen Rider",
@@ -52,6 +42,16 @@
       "platform": "Crunchyroll Amazon Channel"
     },
     {
+      "title": "Running Man",
+      "image": "https://image.tmdb.org/t/p/w300/15SMnscZqd7HZ0bzruatOcKUlOV.jpg",
+      "link": "https://www.themoviedb.org/tv/33238",
+      "synopsis": "Les présentateurs de l'émission sont au nombre de 7, ils affrontent seul ou ensemble les invités afin de gagner la « course finale » et de gagner des « Running …",
+      "status": "En cours",
+      "episodes": "1 saison · 837 épisodes",
+      "nextEpisodeDate": "3 janvier 2027",
+      "platform": "Kocowa"
+    },
+    {
       "title": "New York Unité Spéciale",
       "image": "https://image.tmdb.org/t/p/w300/q2DwtUCzfMc6yKcvxwzJJBp3U1O.jpg",
       "link": "https://www.themoviedb.org/tv/2734",
@@ -62,16 +62,6 @@
       "platform": "Netflix"
     },
     {
-      "title": "New York Police Judiciaire",
-      "image": "https://image.tmdb.org/t/p/w300/7ZFSCSIuW8wzXJL1JezrKcLzV4x.jpg",
-      "link": "https://www.themoviedb.org/tv/549",
-      "synopsis": "À New York, détectives et assistants du procureur tentent de résoudre les affaires les plus délicates. Les uns sur le terrain, les autres devant les tribunaux.…",
-      "status": "En cours",
-      "episodes": "26 saisons · 553 épisodes",
-      "nextEpisodeDate": "7 janvier 2027",
-      "platform": "Amazon Prime Video"
-    },
-    {
       "title": "Only Murders in the Building",
       "image": "https://image.tmdb.org/t/p/w300/ahykwOh8O5qAmPUwJnOn3aKXs0S.jpg",
       "link": "https://www.themoviedb.org/tv/107113",
@@ -80,6 +70,16 @@
       "episodes": "6 saisons · 60 épisodes",
       "nextEpisodeDate": "5 janvier 2027",
       "platform": "Disney Plus"
+    },
+    {
+      "title": "The Rookie : Le Flic de Los Angeles",
+      "image": "https://image.tmdb.org/t/p/w300/aOXBLBRg7M5D2Zrs5luKD5cDB8O.jpg",
+      "link": "https://www.themoviedb.org/tv/79744",
+      "synopsis": "John Nolan, le rookie le plus âgé du LAPD, utilise son expérience de vie, sa détermination et son sens de l’humour pour suivre des recrues âgées de 20 ans de mo…",
+      "status": "En cours",
+      "episodes": "9 saisons · 162 épisodes",
+      "nextEpisodeDate": "6 janvier 2027",
+      "platform": "Netflix"
     }
   ]
 }
