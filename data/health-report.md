@@ -1,17 +1,17 @@
 # Rapport de santé — Programme TV
 
 **Statut global : 🟠 SURVEILLANCE**
-Généré le 1 janvier 2027 à 07:58
+Généré le 1 janvier 2027 à 20:43
 
 11 OK · 1 avertissement(s) · 0 échec(s) · 0 auto-réparation(s)
 
 ## Détail
 
-- ✅ **data/news-ai.json** — 6 élément(s), mis à jour il y a 1.7h.
-- ✅ **data/trends-ai.json** — 6 élément(s), mis à jour il y a 1.7h.
-- ⚠️ **data/videos.json** — Donnée périmée : dernière mise à jour il y a 1180.1h (seuil : 8h).
-- ✅ **data/films-releases.json** — 8 élément(s), mis à jour il y a 1.7h.
-- ✅ **data/series-releases.json** — 8 élément(s), mis à jour il y a 1.7h.
+- ✅ **data/news-ai.json** — 6 élément(s), mis à jour il y a 1.1h.
+- ✅ **data/trends-ai.json** — 6 élément(s), mis à jour il y a 1.1h.
+- ⚠️ **data/videos.json** — Donnée périmée : dernière mise à jour il y a 1192.8h (seuil : 8h).
+- ✅ **data/films-releases.json** — 8 élément(s), mis à jour il y a 1.1h.
+- ✅ **data/series-releases.json** — 8 élément(s), mis à jour il y a 1.1h.
 - ✅ **Radio · France Info** — Flux joignable (HTTP 200).
 - ✅ **Radio · France Culture** — Flux joignable (HTTP 200).
 - ✅ **Radio · France Musique** — Flux joignable (HTTP 200).
