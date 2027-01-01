@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1798784015356,
+  "updatedAt": 1798832416408,
   "items": [
     {
       "title": "Werwulf : la bête maudite",
@@ -65,11 +65,11 @@
       "category": "cinema"
     },
     {
-      "title": "Mouse",
-      "image": "https://image.tmdb.org/t/p/w300/eGAlr3BftYVkPdDnwctHx17r89R.jpg",
-      "link": "https://www.themoviedb.org/movie/1241052",
-      "synopsis": "Inséparables depuis l'enfance, Callie et Minnie profitent de l'été avant d'entamer leur dernière année de lycée. Mais un drame inattendu vient bouleverser leur …",
-      "releaseDate": "6 janvier 2027",
+      "title": "River",
+      "image": "https://image.tmdb.org/t/p/w300/vxykugHZYZoR8NBtcecLBXncB9K.jpg",
+      "link": "https://www.themoviedb.org/movie/1520592",
+      "synopsis": "Il n'y a plus de soleil. Plus de moteur sur le bateau. Pas de réseau. Mais il y a quelqu'un sur la rive. À l'affût.…",
+      "releaseDate": "20 janvier 2027",
       "platform": "Sortie cinéma",
       "category": "cinema"
     }

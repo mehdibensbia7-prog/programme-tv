@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1798784016327,
+  "updatedAt": 1798832417306,
   "items": [
     {
       "title": "Eşref Tek",
@@ -22,14 +22,14 @@
       "platform": "HBO Max"
     },
     {
-      "title": "Doraemon",
-      "image": "https://image.tmdb.org/t/p/w300/9YqdMXlPTQGLIG67vqZdsPdPC4T.jpg",
-      "link": "https://www.themoviedb.org/tv/65733",
-      "synopsis": "Les aventures du chat bleu.…",
+      "title": "Running Man",
+      "image": "https://image.tmdb.org/t/p/w300/15SMnscZqd7HZ0bzruatOcKUlOV.jpg",
+      "link": "https://www.themoviedb.org/tv/33238",
+      "synopsis": "Les présentateurs de l'émission sont au nombre de 7, ils affrontent seul ou ensemble les invités afin de gagner la « course finale » et de gagner des « Running …",
       "status": "En cours",
-      "episodes": "1 saison · 1555 épisodes",
-      "nextEpisodeDate": null,
-      "platform": null
+      "episodes": "1 saison · 837 épisodes",
+      "nextEpisodeDate": "3 janvier 2027",
+      "platform": "Kocowa"
     },
     {
       "title": "Kamen Rider",
@@ -42,16 +42,6 @@
       "platform": "Crunchyroll Amazon Channel"
     },
     {
-      "title": "Running Man",
-      "image": "https://image.tmdb.org/t/p/w300/15SMnscZqd7HZ0bzruatOcKUlOV.jpg",
-      "link": "https://www.themoviedb.org/tv/33238",
-      "synopsis": "Les présentateurs de l'émission sont au nombre de 7, ils affrontent seul ou ensemble les invités afin de gagner la « course finale » et de gagner des « Running …",
-      "status": "En cours",
-      "episodes": "1 saison · 837 épisodes",
-      "nextEpisodeDate": "3 janvier 2027",
-      "platform": "Kocowa"
-    },
-    {
       "title": "New York Unité Spéciale",
       "image": "https://image.tmdb.org/t/p/w300/q2DwtUCzfMc6yKcvxwzJJBp3U1O.jpg",
       "link": "https://www.themoviedb.org/tv/2734",
@@ -59,6 +49,16 @@
       "status": "En cours",
       "episodes": "28 saisons · 605 épisodes",
       "nextEpisodeDate": "7 janvier 2027",
+      "platform": "Netflix"
+    },
+    {
+      "title": "The Rookie : Le Flic de Los Angeles",
+      "image": "https://image.tmdb.org/t/p/w300/aOXBLBRg7M5D2Zrs5luKD5cDB8O.jpg",
+      "link": "https://www.themoviedb.org/tv/79744",
+      "synopsis": "John Nolan, le rookie le plus âgé du LAPD, utilise son expérience de vie, sa détermination et son sens de l’humour pour suivre des recrues âgées de 20 ans de mo…",
+      "status": "En cours",
+      "episodes": "9 saisons · 162 épisodes",
+      "nextEpisodeDate": "6 janvier 2027",
       "platform": "Netflix"
     },
     {
@@ -72,14 +72,14 @@
       "platform": "Disney Plus"
     },
     {
-      "title": "라디오스타",
-      "image": "https://image.tmdb.org/t/p/w300/ofo50w2DTFcPkOm3iguWGU3Y8cw.jpg",
-      "link": "https://www.themoviedb.org/tv/65270",
-      "synopsis": "Aucun résumé disponible.",
+      "title": "New York Police Judiciaire",
+      "image": "https://image.tmdb.org/t/p/w300/7ZFSCSIuW8wzXJL1JezrKcLzV4x.jpg",
+      "link": "https://www.themoviedb.org/tv/549",
+      "synopsis": "À New York, détectives et assistants du procureur tentent de résoudre les affaires les plus délicates. Les uns sur le terrain, les autres devant les tribunaux.…",
       "status": "En cours",
-      "episodes": "2 saisons · 996 épisodes",
-      "nextEpisodeDate": "6 janvier 2027",
-      "platform": "Kocowa"
+      "episodes": "26 saisons · 553 épisodes",
+      "nextEpisodeDate": "7 janvier 2027",
+      "platform": "Amazon Prime Video"
     }
   ]
 }
